@@ -4,6 +4,7 @@ const app = express()
 
 
 app.get('/usuarios', (request, response) =>{
+    console.log(request)
     response.send('Rota de usuários')
 })
 
